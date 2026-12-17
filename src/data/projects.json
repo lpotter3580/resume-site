@@ -4,15 +4,26 @@
         "description":"echoes is a Vertically Integrated Project at RIT. I am a web developer, meaning I help add new features to their website and help fix bugs as they come up. I work part time for course credit and can work on whatever part of the website I want to. This past semester, I created their brand guide, a page to show off current opportunities in the project, helped implement images into their game pages, and updated the web documentation.",
         "startDate":"Jan 2026",
         "endDate":"Present",
-        "role":"Web Designer/Developer",
+        "role":"Webmaster (Jan 2027-Present), Web Designer/Developer (Jan 2026-Dec 2026)",
         "skillsList":"Svelte, Tailwind CSS, JS, Vite, NodeJS, Agile Methodology",
         "imgUrl":"/echoes-site.png",
         "altText":"Front page of the echoes Website",
         "link":"https://www.echoes-vip.org"
     },
     {
+        "title":"Token Tumble",
+        "description":"This was my final project for my Web Development class in Fall of 2026. The point of this project was to demonstrate our ability to make user-friendly interactive experiences for the web browser, particularly using PIXI.js. Token Tumble leverages PIXI Graphics to create a competitive shuffleboard-esque game experience, in which two human players compete to see who can launch tokens at the center of the screen more effectively. The game features lots of physics interactions, fully coded by myself from scratch, applying my math and physics knowledge.",
+        "startDate":"Nov 2026",
+        "endDate":"Dec 2026",
+        "role":"Solo Developer",
+        "skillsList":"PIXI.js, Prototyping with Figma, Linear Algebra, JavaScript, UX",
+        "imgUrl":"/tokentumble.png",
+        "altText":"A target on a green background with two cyan tokens and two magenta tokens.",
+        "link":"https://people.rit.edu/lcp3352/235/project3"
+    },
+    {
         "title":"Synonym Web",
-        "description":"I made this project as part of a Web Development class to learn how to use APIs. The webpage calls the Merriam-Webster Thesaurus API to return a list of synonyms for any given word. The page then makes a game out of it by asking users to input a start and end word and then try to get from one word to another by connecting mutual synonyms. I made this in about two weeks and it taught me a lot about JavaScript and using it to call and parse results from an API using AJAX principles.",
+        "description":"I made this project as part of the same Web Development class as Token Tumble to learn how to use APIs. The webpage calls the Merriam-Webster Thesaurus API to return a list of synonyms for any given word. The page then makes a game out of it by asking users to input a start and end word and then try to get from one word to another by connecting mutual synonyms. I made this in about two weeks and it taught me a lot about JavaScript and using it to call and parse results from an API using AJAX principles.",
         "startDate":"Nov 2026",
         "endDate":"Nov 2026",
         "role":"Solo Developer",
@@ -33,12 +44,12 @@
         "link":"https://emmar-rit.itch.io/space-shrimp"
     },
     {
-        "title":"WITR Library Project",
-        "description":"RIT's radio station, WITR 89.7, has the second largest privately owned CD and Vinyl collection in the state of New York. The Library Project aims to label, organize, and catalgue all of our CDs, and preserve all our vinyls. As Assistant Librarian, I am in charge of cataloging every CD into our own database, as well as being one of two people involved in leading a team of volunteers organizing this collection. We also have a collection of DAT recordings from the 90's that we are currently working to archive.",
+        "title":"WITR DiscLib",
+        "description":"RIT's radio station, WITR 89.7, has the second largest privately owned CD and Vinyl collection in the state of New York. I was hired to help catalogue it digitally by developing a cataloguing software from the gound up. I worked on the UI and overall look and feel of the software, while our Chief Engineer did the backend. It was important for this project to have an intuitive design on the frontend, because most of the users will be volunteers who need to know how it works with minimal onboarding. The software runs on the ASP.NET framework, with C# on the backend and .razor files for the actual web pages. I hope to apply the software and start cataloguing CDs in early 2027.",
         "startDate":"Sept 2026",
         "endDate":"Present",
-        "role":"Assistant Librarian",
-        "skillsList":"Databases, Organization, C#, Volunteer Recruiting, Library Management",
+        "role":"Assistant Librarian / Frontend Developer",
+        "skillsList":"Databases, Organization, C#, ASP.NET, UX",
         "imgUrl":"/library.png",
         "altText":"Library shelves stacked with CDs",
         "link":null

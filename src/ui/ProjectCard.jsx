@@ -1,12 +1,12 @@
 export default function ProjectCard({title, description, startDate, endDate, role, skillsList, imgUrl, altText, link}){
     return (
         <>
-        <section class="bubble">
+        <a href={link} target="_blank" class="bubble">
             <div class="container mb-15">
                 <img src={imgUrl} alt={altText} class="project-size"></img>
                 <div>
                     <div>
-                        <a href={link} target="_blank"><h3>{title}</h3></a>
+                        <h3>{title}</h3>
                         <ul class="list">
                             <li><h4>{role}</h4></li>
                             <li><h4>{skillsList}</h4></li>
@@ -21,7 +21,7 @@ export default function ProjectCard({title, description, startDate, endDate, rol
                 
             </div>
             <p class="small">{description}</p>
-        </section>
+        </a>
         </>
     );
 }
